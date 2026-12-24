@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "Amizade Amigável",
-  "notes": "Bata de leve um celular no outro e veja o que acontece. Abra o app Amizade nos dois.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v14.apk"
+  "versionCode": 15,
+  "versionName": "15.0",
+  "notes": "Amigos com chat e voz, teclado próprio, telefone, toques novos, termômetro e Termux na loja.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v15.apk"
 }

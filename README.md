@@ -8,12 +8,12 @@ São duas edições:
 
 | Edição | Para quais celulares | Baixar |
 |---|---|---|
-| **Serpdroid Plus 2.1** | Android 10 ou mais novo | [SerpdroidPlus_v2.1.apk](SerpdroidPlus_v2.1.apk) |
-| **Serpdroid Clássico (v14)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v14.apk](SerpdroidOS_v14.apk) |
+| **Serpdroid Plus 2.2** | Android 10 ou mais novo | [SerpdroidPlus_v2.2.apk](SerpdroidPlus_v2.2.apk) |
+| **Serpdroid Clássico (v15)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v15.apk](SerpdroidOS_v15.apk) |
 
 ## Serpdroid Plus
 
-> A versão 2.1 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
+> A versão 2.2 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
 
 ### Recursos
 
@@ -55,8 +55,8 @@ O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa s
 
 | Arquivo | Para que serve |
 |---|---|
-| [SerpdroidOS_v14.apk](SerpdroidOS_v14.apk) | Versão atual, instalação normal |
-| [Serpdroid_v14_TWRP.zip](Serpdroid_v14_TWRP.zip) | Versão atual pelo TWRP (necessário para as miniaturas dos apps recentes e para atualizar sozinho) |
+| [SerpdroidOS_v15.apk](SerpdroidOS_v15.apk) | Versão atual, instalação normal |
+| [Serpdroid_v15_TWRP.zip](Serpdroid_v15_TWRP.zip) | Versão atual pelo TWRP (necessário para as miniaturas dos apps recentes e para atualizar sozinho) |
 | [Serpdroid_TWRP_remover.zip](Serpdroid_TWRP_remover.zip) | Remove o que o TWRP instalou |
 | [SerpdroidOS_v7.apk](SerpdroidOS_v7.apk) | Versão anterior |
 
@@ -65,16 +65,27 @@ Recursos: SerpID com PIN, apps em páginas, categorias e pastas, câmera, Wi-Fi 
 Instalar pelo computador, com a Depuração USB ligada:
 
 ```
-adb install -r SerpdroidOS_v14.apk
+adb install -r SerpdroidOS_v15.apk
 ```
 
 O Clássico consulta o `update.json` deste repositório a cada 6 horas e ao desbloquear, e avisa quando há versão nova. Você escolhe se atualiza. Instalado pelo TWRP, ele instala sozinho depois do seu "Atualizar"; instalado como app comum, o Android pede um toque em **Instalar**. No Android 5.1 é preciso ter pelo menos a versão 10. O Plus ainda não tem atualização automática.
 
-## Amizade Amigável
+## Novidades nas duas edições
 
-Abra em dois celulares no mesmo Wi-Fi e bata um no outro de leve: os dois apitam, vibram e a cobrinha passa de uma tela para a outra. Funciona entre o Clássico e o Plus. No Clássico, abra **Amizade** na lista de apps; no Plus, **Central > Amizade Amigável**. Os aparelhos só trocam um aviso de "bati agora" pela rede local.
+| Recurso | O que faz | Onde abrir no Clássico | Onde abrir no Plus |
+|---|---|---|---|
+| Amizade Amigável | Bata um celular no outro, confira o código e os dois dizem "Sim". Depois dá para conversar por texto e voz (sem vídeo) | Amizade | Central > Amizade Amigável |
+| Telefone | Ligação pelo chip. Sem chip mostra "Sem rede" | Ligar | Central > Ligar |
+| Toques | 7 toques de ligação e 2 sons de abertura | Toques | Central > Toques |
+| Teclado Serpdroid | 3 temas ou sua foto, som de clique, voz, colar e tradução PT/EN | Teclado | Central > Teclado |
+| Termômetro | Temperatura e previsão da cidade escolhida | Termômetro | Central > Termômetro |
+| Termux | Terminal Linux, instalado pela SerpStore | SerpStore | SerpStore |
+
+Amizade, mensagens e voz funcionam com os dois aparelhos **no mesmo Wi-Fi**. Não há servidor: mensagem enviada com o amigo fora da rede fica marcada como não entregue.
 
 ## Privacidade
+
+Mensagens e voz entre amigos são cifradas e vão direto de um aparelho ao outro. No teclado, a tradução envia o trecho ao [MyMemory](https://mymemory.translated.net) só quando você toca no botão, e a voz usa o serviço de voz do aparelho (em geral o do Google).
 
 O Serpdroid não tem servidor próprio nem coleta dados: PIN, notas e arquivos ficam no aparelho. No Plus, o nome da cidade que você escolher para o clima é enviado ao [Open-Meteo](https://open-meteo.com). A SerpStore baixa os apps direto dos sites deles.
 
