@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "12.0",
-  "notes": "SerpServer com estatísticas, alertas de segurança e bloqueio de aparelhos.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v12.apk"
+  "versionCode": 13,
+  "versionName": "13.0",
+  "notes": "Bloqueio trava o site na hora. Aviso de versão nova mesmo com o app fechado.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v13.apk"
 }
