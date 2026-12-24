@@ -2,10 +2,56 @@
 
 # Serpdroid OS
 
-Tela inicial (launcher) leve para Android, feita por Antônio Ângelo para o Galaxy J1 Mini (Android 5.1).
-Não substitui o sistema do celular.
+Tela inicial (launcher) para Android, feita por Antônio Ângelo. Não substitui o sistema do celular.
 
-## Downloads
+São duas edições:
+
+| Edição | Para quais celulares | Baixar |
+|---|---|---|
+| **Serpdroid Plus 2.0** | Android 10 ou mais novo | [SerpdroidPlus_v2.0.apk](SerpdroidPlus_v2.0.apk) |
+| **Serpdroid Clássico (v8)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v8.apk](SerpdroidOS_v8.apk) |
+
+## Serpdroid Plus
+
+> A versão 2.0 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
+
+### Recursos
+
+- **Tela inicial de verdade:** páginas para os lados, ícones que você arrasta para onde quiser e pastas
+- **Gaveta de apps:** deslize para cima para ver todos, com pesquisa
+- **Widgets:** deslize para a página da esquerda para ver relógio, clima, bateria e sua nota
+- **Painel:** deslize para baixo para ver atalhos e notificações, com foto quando o app envia
+- **Personalizar:** foto sua de fundo, cores que acompanham a foto, formato e tamanho dos ícones
+- Bloqueio por PIN, bloco de notas, SerpDrive com HTTPS e SerpStore
+- NFC, lanterna e outros recursos aparecem conforme o que o aparelho tem
+- Pagamento por aproximação feito pela Carteira do Google
+
+### Como usar
+
+| Para | Faça |
+|---|---|
+| Ver todos os apps | Deslize para cima |
+| Colocar um app na tela | Na gaveta, segure o app |
+| Mover um ícone | Segure e arraste. Para outra página, passe sobre "‹ Página" ou "Página ›" e solte no lugar |
+| Criar pasta | Arraste um app para cima de outro |
+| Tirar da pasta | Abra a pasta e segure o app |
+| Remover da tela | Arraste até "Remover" |
+
+### Instalar
+
+1. Baixe o APK no celular e abra o arquivo.
+2. Se o Android pedir, permita instalar apps dessa fonte.
+3. Para usar como tela inicial: **Central > Personalizar > Usar como tela inicial do celular**.
+
+### Liberar notificações
+
+No painel, toque em **Liberar notificações**. No Android 13 ou mais novo, o sistema pode dizer que a configuração é restrita. Nesse caso, abra as informações do app, toque nos três pontinhos, permita as configurações restritas e tente de novo.
+
+### SerpDrive no computador
+
+O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa sobre o certificado porque ele é criado pelo próprio celular: confira se a impressão digital SHA-256 é a mesma que aparece no app antes de continuar.
+
+## Serpdroid Clássico
 
 | Arquivo | Para que serve |
 |---|---|
@@ -14,26 +60,20 @@ Não substitui o sistema do celular.
 | [Serpdroid_TWRP_remover.zip](Serpdroid_TWRP_remover.zip) | Remove o que o TWRP instalou |
 | [SerpdroidOS_v7.apk](SerpdroidOS_v7.apk) | Versão anterior |
 
-## Recursos
+Recursos: SerpID com PIN, apps em páginas, categorias e pastas, câmera, Wi-Fi com QR Code, SerpDrive, SerpStore, calculadora, notas, painel de atalhos, notificações, apps recentes e modo desenvolvedor.
 
-- SerpID com PIN, apps em páginas, categorias e pastas
-- Câmera, Wi-Fi com QR Code, SerpDrive, SerpStore, calculadora e notas
-- Painel de atalhos, notificações e tela de apps recentes
-- Modo desenvolvedor com prompt de comando
-
-## Instalar
-
-Pelo computador, com a Depuração USB ligada:
+Instalar pelo computador, com a Depuração USB ligada:
 
 ```
 adb install -r SerpdroidOS_v8.apk
 ```
 
-## Atualizações
+A partir da versão 8, o Clássico consulta o `update.json` deste repositório e avisa quando há versão nova. Isso só funciona com o repositório **público**. O Plus ainda não tem atualização automática.
 
-A partir da versão 8, o app consulta o `update.json` deste repositório e avisa quando há versão nova.
-Isso só funciona com o repositório **público**.
+## Privacidade
+
+O Serpdroid não tem servidor próprio nem coleta dados: PIN, notas e arquivos ficam no aparelho. No Plus, o nome da cidade que você escolher para o clima é enviado ao [Open-Meteo](https://open-meteo.com). A SerpStore baixa os apps direto dos sites deles.
 
 ## Avisos
 
-Projeto pessoal, sem garantia. A SerpStore baixa apps de terceiros; no Android 5.1 o download pode falhar por causa de certificados antigos.
+Projeto pessoal, sem garantia. A SerpStore instala apps de terceiros; no Android 5.1 o download pode falhar por causa de certificados antigos.
