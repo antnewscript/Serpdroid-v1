@@ -51,6 +51,10 @@ No painel, toque em **Liberar notificações**. No Android 13 ou mais novo, o si
 
 O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa sobre o certificado porque ele é criado pelo próprio celular: confira se a impressão digital SHA-256 é a mesma que aparece no app antes de continuar.
 
+### O celular não deixa instalar?
+
+Baixe a [versão direta](SerpdroidPlus_v2.2_direto.apk). Ela é igual, mas **sem o painel de notificações**, que pede um acesso que o Play Protect costuma bloquear em APK instalado por fora.
+
 ## Serpdroid Clássico
 
 | Arquivo | Para que serve |
