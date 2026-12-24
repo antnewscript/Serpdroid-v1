@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "10.0",
-  "notes": "Corrige a consulta e o download de atualizações no Android 5.1.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v10.apk"
+  "versionCode": 11,
+  "versionName": "11.0",
+  "notes": "Novo: SerpServer, para hospedar um site no celular pela rede Wi-Fi.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v11.apk"
 }

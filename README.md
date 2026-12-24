@@ -9,7 +9,7 @@ São duas edições:
 | Edição | Para quais celulares | Baixar |
 |---|---|---|
 | **Serpdroid Plus 2.0** | Android 10 ou mais novo | [SerpdroidPlus_v2.0.apk](SerpdroidPlus_v2.0.apk) |
-| **Serpdroid Clássico (v10)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v10.apk](SerpdroidOS_v10.apk) |
+| **Serpdroid Clássico (v11)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v11.apk](SerpdroidOS_v11.apk) |
 
 ## Serpdroid Plus
 
@@ -55,17 +55,17 @@ O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa s
 
 | Arquivo | Para que serve |
 |---|---|
-| [SerpdroidOS_v10.apk](SerpdroidOS_v10.apk) | Versão atual, instalação normal |
+| [SerpdroidOS_v11.apk](SerpdroidOS_v11.apk) | Versão atual, instalação normal |
 | [Serpdroid_v8_TWRP.zip](Serpdroid_v8_TWRP.zip) | Versão 8 pelo TWRP (necessário para as miniaturas dos apps recentes) |
 | [Serpdroid_TWRP_remover.zip](Serpdroid_TWRP_remover.zip) | Remove o que o TWRP instalou |
 | [SerpdroidOS_v7.apk](SerpdroidOS_v7.apk) | Versão anterior |
 
-Recursos: SerpID com PIN, apps em páginas, categorias e pastas, câmera, Wi-Fi com QR Code, SerpDrive, SerpStore, calculadora, notas, painel de atalhos, notificações, apps recentes e modo desenvolvedor.
+Recursos: SerpID com PIN, apps em páginas, categorias e pastas, câmera, Wi-Fi com QR Code, SerpDrive, SerpServer (hospeda um site na rede Wi-Fi), SerpStore, calculadora, notas, painel de atalhos, notificações, apps recentes e modo desenvolvedor.
 
 Instalar pelo computador, com a Depuração USB ligada:
 
 ```
-adb install -r SerpdroidOS_v10.apk
+adb install -r SerpdroidOS_v11.apk
 ```
 
 O Clássico consulta o `update.json` deste repositório e avisa quando há versão nova. No Android 5.1 isso só funciona **a partir da versão 10**: as anteriores não reconhecem o certificado do GitHub, então a versão 10 precisa ser instalada manualmente uma vez. O Plus ainda não tem atualização automática.
