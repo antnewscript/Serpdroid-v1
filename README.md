@@ -9,7 +9,7 @@ São duas edições:
 | Edição | Para quais celulares | Baixar |
 |---|---|---|
 | **Serpdroid Plus 2.0** | Android 10 ou mais novo | [SerpdroidPlus_v2.0.apk](SerpdroidPlus_v2.0.apk) |
-| **Serpdroid Clássico (v8)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v8.apk](SerpdroidOS_v8.apk) |
+| **Serpdroid Clássico (v10)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v10.apk](SerpdroidOS_v10.apk) |
 
 ## Serpdroid Plus
 
@@ -55,8 +55,8 @@ O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa s
 
 | Arquivo | Para que serve |
 |---|---|
-| [SerpdroidOS_v8.apk](SerpdroidOS_v8.apk) | Versão atual, instalação normal |
-| [Serpdroid_v8_TWRP.zip](Serpdroid_v8_TWRP.zip) | Versão atual pelo TWRP (necessário para as miniaturas dos apps recentes) |
+| [SerpdroidOS_v10.apk](SerpdroidOS_v10.apk) | Versão atual, instalação normal |
+| [Serpdroid_v8_TWRP.zip](Serpdroid_v8_TWRP.zip) | Versão 8 pelo TWRP (necessário para as miniaturas dos apps recentes) |
 | [Serpdroid_TWRP_remover.zip](Serpdroid_TWRP_remover.zip) | Remove o que o TWRP instalou |
 | [SerpdroidOS_v7.apk](SerpdroidOS_v7.apk) | Versão anterior |
 
@@ -65,10 +65,10 @@ Recursos: SerpID com PIN, apps em páginas, categorias e pastas, câmera, Wi-Fi 
 Instalar pelo computador, com a Depuração USB ligada:
 
 ```
-adb install -r SerpdroidOS_v8.apk
+adb install -r SerpdroidOS_v10.apk
 ```
 
-A partir da versão 8, o Clássico consulta o `update.json` deste repositório e avisa quando há versão nova. Isso só funciona com o repositório **público**. O Plus ainda não tem atualização automática.
+O Clássico consulta o `update.json` deste repositório e avisa quando há versão nova. No Android 5.1 isso só funciona **a partir da versão 10**: as anteriores não reconhecem o certificado do GitHub, então a versão 10 precisa ser instalada manualmente uma vez. O Plus ainda não tem atualização automática.
 
 ## Privacidade
 

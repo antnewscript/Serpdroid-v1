@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "9.0",
-  "notes": "Atualização de teste. Nada muda no app.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v9.apk"
+  "versionCode": 10,
+  "versionName": "10.0",
+  "notes": "Corrige a consulta e o download de atualizações no Android 5.1.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v10.apk"
 }
