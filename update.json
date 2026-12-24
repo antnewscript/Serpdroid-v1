@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "11.0",
-  "notes": "Novo: SerpServer, para hospedar um site no celular pela rede Wi-Fi.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v11.apk"
+  "versionCode": 12,
+  "versionName": "12.0",
+  "notes": "SerpServer com estatísticas, alertas de segurança e bloqueio de aparelhos.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v12.apk"
 }
