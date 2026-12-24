@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "15.0",
-  "notes": "Amigos com chat e voz, teclado próprio, telefone, toques novos, termômetro e Termux na loja.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v15.apk"
+  "versionCode": 16,
+  "versionName": "16.0",
+  "notes": "Novo SerpFriends: seus amigos em uma tela de contatos, com ligar e conversar.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v16.apk"
 }
