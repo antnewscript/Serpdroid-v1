@@ -8,12 +8,12 @@ São duas edições:
 
 | Edição | Para quais celulares | Baixar |
 |---|---|---|
-| **Serpdroid Plus 2.2** | Android 10 ou mais novo | [SerpdroidPlus_v2.2.apk](SerpdroidPlus_v2.2.apk) |
+| **Serpdroid Plus 2.3** | Android 10 ou mais novo | [SerpdroidPlus_v2.3.apk](SerpdroidPlus_v2.3.apk) |
 | **Serpdroid Clássico (v15)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v15.apk](SerpdroidOS_v15.apk) |
 
 ## Serpdroid Plus
 
-> A versão 2.2 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
+> A versão 2.3 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
 
 ### Recursos
 
@@ -53,7 +53,7 @@ O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa s
 
 ### O celular não deixa instalar?
 
-Baixe a [versão direta](SerpdroidPlus_v2.2_direto.apk). Ela é igual, mas **sem o painel de notificações**, que pede um acesso que o Play Protect costuma bloquear em APK instalado por fora.
+Baixe a [versão direta](SerpdroidPlus_v2.3_direto.apk). Ela é igual, mas **sem o painel de notificações**, que pede um acesso que o Play Protect costuma bloquear em APK instalado por fora.
 
 ## Serpdroid Clássico
 
@@ -78,11 +78,11 @@ O Clássico consulta o `update.json` deste repositório a cada 6 horas e ao desb
 
 | Recurso | O que faz | Onde abrir no Clássico | Onde abrir no Plus |
 |---|---|---|---|
-| Amizade Amigável | Bata um celular no outro, confira o código e os dois dizem "Sim". Depois dá para conversar por texto e voz (sem vídeo) | Amizade | Central > Amizade Amigável |
-| Telefone | Ligação pelo chip. Sem chip mostra "Sem rede" | Ligar | Central > Ligar |
-| Toques | 7 toques de ligação e 2 sons de abertura | Toques | Central > Toques |
-| Teclado Serpdroid | 3 temas ou sua foto, som de clique, voz, colar e tradução PT/EN | Teclado | Central > Teclado |
-| Termômetro | Temperatura e previsão da cidade escolhida | Termômetro | Central > Termômetro |
+| Amizade Amigável | Bata um celular no outro, confira o código e os dois dizem "Sim". Depois dá para conversar por texto e voz (sem vídeo) | Amizade | Ícone Amizade |
+| Telefone | Ligação pelo chip. Sem chip mostra "Sem rede" | Ligar | Ícone Ligar |
+| Toques | 7 toques de ligação e 2 sons de abertura | Toques | Ícone Toques |
+| Teclado Serpdroid | 3 temas ou sua foto, som de clique, voz, colar e tradução PT/EN | Teclado | Ícone Teclado |
+| Termômetro | Temperatura e previsão da cidade escolhida | Termômetro | Ícone Termômetro |
 | Termux | Terminal Linux, instalado pela SerpStore | SerpStore | SerpStore |
 
 Amizade, mensagens e voz funcionam com os dois aparelhos **no mesmo Wi-Fi**. Não há servidor: mensagem enviada com o amigo fora da rede fica marcada como não entregue.
