@@ -4,6 +4,8 @@
 
 Tela inicial (launcher) para Android, feita por Antônio Ângelo. Não substitui o sistema do celular.
 
+A história do projeto está no **[Devlog](DEVLOG.md)**.
+
 São duas edições:
 
 | Edição | Para quais celulares | Baixar |
