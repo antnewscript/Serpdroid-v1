@@ -1,10 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "18.0",
-  "notes": "Teclado novo, tela de Olá, atualização automática e botão de resetar.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v18.apk",
-  "plusCode": 9,
-  "plusName": "2.6",
-  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.6.apk",
-  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.6_direto.apk"
+  "versionCode": 20,
+  "versionName": "20.0",
+  "notes": "Papéis de parede novos, Configurações, envio de feedback e correções.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v20.apk",
+  "plusCode": 11,
+  "plusName": "2.8",
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.8.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.8_direto.apk"
 }

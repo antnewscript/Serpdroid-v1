@@ -62,7 +62,7 @@ Na mesma leva vieram o telefone (que mostra "Sem rede" sem chip), os toques, o *
 ## Cara de celular novo (25 e 26/12)
 
 - **Publicado (v18 e Plus 2.6):** tela de "Olá" em várias línguas, perfil com PIN e foto, teclado redesenhado, atualização automática e botão de resetar.
-- **Em teste, ainda não publicado:** papéis de parede com fotos, app de Configurações, ajuda contra o aviso "DiagMonAgent parou" (um app da Samsung), tela para mandar feedback e atualização de teste só para o celular de quem desenvolve.
+- **Publicado (v20 e Plus 2.8):** papéis de parede com fotos, app de Configurações, ajuda contra o aviso "DiagMonAgent parou" (um app da Samsung), tela para mandar feedback (o envio direto ainda será ligado) e atualização de teste só para o celular de quem desenvolve.
 
 ## Tudo o que ele tem
 
@@ -83,7 +83,7 @@ Alguns recursos existem só em uma das edições ou dependem do aparelho.
 
 - [Open-Meteo](https://open-meteo.com): a API do clima.
 - [MyMemory](https://mymemory.translated.net): a API de tradução do teclado.
-- [Google Apps Script](https://developers.google.com/apps-script): vai receber o feedback (em teste).
+- [Google Apps Script](https://developers.google.com/apps-script): vai receber o feedback (ainda não ligado).
 
 **Ferramentas e bibliotecas**
 
@@ -94,7 +94,7 @@ Alguns recursos existem só em uma das edições ou dependem do aparelho.
 
 - [Markor](https://github.com/gsantner/markor), [Material Files](https://github.com/zhanghai/MaterialFiles), [KeePassDX](https://github.com/Kunzisoft/KeePassDX) e [Termux](https://github.com/termux/termux-app), com downloads do [F-Droid](https://f-droid.org) e do GitHub
 
-**Imagem (na versão em teste)**
+**Imagem**
 
 - Papel de parede "Aurora": tommyvideo, no [Pixabay](https://pixabay.com)
 
