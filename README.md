@@ -8,12 +8,12 @@ São duas edições:
 
 | Edição | Para quais celulares | Baixar |
 |---|---|---|
-| **Serpdroid Plus 2.5** | Android 10 ou mais novo | [SerpdroidPlus_v2.5.apk](SerpdroidPlus_v2.5.apk) |
-| **Serpdroid Clássico (v17)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v17.apk](SerpdroidOS_v17.apk) |
+| **Serpdroid Plus 2.6** | Android 10 ou mais novo | [SerpdroidPlus_v2.6.apk](SerpdroidPlus_v2.6.apk) |
+| **Serpdroid Clássico (v18)** | Android 5.1, feito para o Galaxy J1 Mini | [SerpdroidOS_v18.apk](SerpdroidOS_v18.apk) |
 
 ## Serpdroid Plus
 
-> A versão 2.5 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
+> A versão 2.6 compila e está assinada, mas **ainda não foi testada em um celular**. Se algo falhar, anote o que você fez e o modelo do aparelho.
 
 ### Recursos
 
@@ -53,14 +53,14 @@ O celular e o computador precisam estar na mesma rede Wi-Fi. O navegador avisa s
 
 ### O celular não deixa instalar?
 
-Baixe a [versão direta](SerpdroidPlus_v2.5_direto.apk). Ela é igual, mas **sem o painel de notificações**, que pede um acesso que o Play Protect costuma bloquear em APK instalado por fora.
+Baixe a [versão direta](SerpdroidPlus_v2.6_direto.apk). Ela é igual, mas **sem o painel de notificações**, que pede um acesso que o Play Protect costuma bloquear em APK instalado por fora.
 
 ## Serpdroid Clássico
 
 | Arquivo | Para que serve |
 |---|---|
-| [SerpdroidOS_v17.apk](SerpdroidOS_v17.apk) | Versão atual, instalação normal |
-| [Serpdroid_v17_TWRP.zip](Serpdroid_v17_TWRP.zip) | Versão atual pelo TWRP (necessário para as miniaturas dos apps recentes e para atualizar sozinho) |
+| [SerpdroidOS_v18.apk](SerpdroidOS_v18.apk) | Versão atual, instalação normal |
+| [Serpdroid_v18_TWRP.zip](Serpdroid_v18_TWRP.zip) | Versão atual pelo TWRP (necessário para as miniaturas dos apps recentes, para atualizar sozinho e para reiniciar o celular) |
 | [Serpdroid_TWRP_remover.zip](Serpdroid_TWRP_remover.zip) | Remove o que o TWRP instalou |
 | [SerpdroidOS_v7.apk](SerpdroidOS_v7.apk) | Versão anterior |
 
@@ -69,10 +69,19 @@ Recursos: SerpID com PIN, apps em páginas, categorias e pastas, câmera, Wi-Fi 
 Instalar pelo computador, com a Depuração USB ligada:
 
 ```
-adb install -r SerpdroidOS_v17.apk
+adb install -r SerpdroidOS_v18.apk
 ```
 
-O Clássico consulta o `update.json` deste repositório a cada 6 horas e ao desbloquear, e avisa quando há versão nova. Você escolhe se atualiza. Instalado pelo TWRP, ele instala sozinho depois do seu "Atualizar"; instalado como app comum, o Android pede um toque em **Instalar**. No Android 5.1 é preciso ter pelo menos a versão 10. O Plus ainda não tem atualização automática.
+## Primeira abertura, atualização e reset
+
+> A versão 18 (Clássico) e a 2.6 (Plus) **ainda não foram testadas em um celular**.
+
+- **Tela de "Olá":** arraste para o lado para aceitar os termos, criar seu perfil (nome, PIN e foto) e, se quiser, instalar alguns apps.
+- **Atualização automática:** as duas edições consultam o `update.json` deste repositório. Com a tela inicial parada, abre a tela de atualização com 20 segundos de contagem; dá para escolher **Depois** ou **Pular essa versão**. O Android pede um toque em **Instalar**, menos no Clássico instalado pelo TWRP, que instala sozinho e reinicia o celular.
+- **Resetar o Serpdroid** (Clássico em **Mais**, Plus na **Central**): pede o PIN, volta os ajustes ao padrão e mostra o "Olá" de novo. Fotos, arquivos, notas, amigos e outros apps ficam.
+- **Teclado novo:** mais símbolos, emojis, acentos ao segurar a letra e dois toques em ⇧ para travar maiúsculas.
+
+O Plus só passa a atualizar sozinho a partir da 2.6, que precisa ser instalada à mão.
 
 ## Novidades nas duas edições
 

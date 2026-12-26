@@ -1,6 +1,10 @@
 {
-  "versionCode": 17,
-  "versionName": "17.0",
-  "notes": "Ligação com fotos, barrinhas de voz, mudo e figurinhas com som.",
-  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v17.apk"
+  "versionCode": 18,
+  "versionName": "18.0",
+  "notes": "Teclado novo, tela de Olá, atualização automática e botão de resetar.",
+  "apk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidOS_v18.apk",
+  "plusCode": 9,
+  "plusName": "2.6",
+  "plusApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.6.apk",
+  "plusDirectApk": "https://raw.githubusercontent.com/antnewscript/Serpdroid-v1/main/SerpdroidPlus_v2.6_direto.apk"
 }
